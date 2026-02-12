@@ -1,0 +1,55 @@
+Filename,Language,Readable_Score_1to5,Regional_Language_Accuracy,Section_Numbering_Correct,Broken_Characters_Count,Line_Continuity_Issues,Page_Breaks_Preserved,Major_Errors,Notes
+file1.pdf,Hindi,4,Good,Yes,2,Minor,Yes,"Spacing issues in paragraph 3","Overall good quality"
+file2.pdf,Mixed (Hindi/English),3,Fair,No,"Section 2.1 corrupted",5,Moderate,No,"Line merging in page 2, Missing paragraph on page 4",""
+file3.pdf,Marathi,5,Excellent,Yes,0,None,Yes,"","Perfect extraction"
+
+# Evaluation Criteria:
+# 
+# Readable_Score_1to5:
+#   5 = Perfect - No errors, completely readable
+#   4 = Excellent - Minor spacing issues only
+#   3 = Good - Readable with some errors
+#   2 = Fair - Significant errors but salvageable
+#   1 = Poor - Unusable, heavy corruption
+#
+# Regional_Language_Accuracy:
+#   Excellent = 95-100% characters correct
+#   Good = 85-94% characters correct
+#   Fair = 70-84% characters correct
+#   Poor = <70% characters correct
+#
+# Section_Numbering_Correct:
+#   Yes = All section numbers preserved
+#   Partial = Some section numbers missing/corrupted
+#   No = Section numbering broken
+#
+# Broken_Characters_Count:
+#   Count obvious broken/corrupted characters per page
+#   0 = None
+#   1-5 = Minor
+#   6-20 = Moderate
+#   20+ = Severe
+#
+# Line_Continuity_Issues:
+#   None = Lines break correctly
+#   Minor = 1-2 line merges/breaks
+#   Moderate = 3-10 line issues
+#   Severe = 10+ line issues
+#
+# Page_Breaks_Preserved:
+#   Yes = Clear page separation
+#   Partial = Some page breaks missing
+#   No = No page break markers
+#
+# Major_Errors:
+#   Describe specific problems:
+#   - Missing paragraphs
+#   - Repeated text
+#   - Corrupted sections
+#   - Tables mangled
+#   - Ligature mistakes
+#
+# Success Threshold:
+#   90% of files with Readable_Score >= 4
+#   AND Regional_Language_Accuracy = Good or Excellent
+#   AND Section_Numbering_Correct = Yes or Partial

@@ -1,0 +1,44 @@
+# API Keys and Secrets
+.env
+config.env
+*.key
+
+# Test Input Files (PDFs may be sensitive)
+test_input/*.pdf
+
+# Output Files
+test_output/*.txt
+test_output/*.json
+
+# Logs
+logs/*.log
+logs/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Evaluation Results (may contain sensitive findings)
+evaluation_results.csv
+
+# Backup files
+*.bak
+*.backup
+*~
